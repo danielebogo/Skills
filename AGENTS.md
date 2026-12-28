@@ -13,9 +13,19 @@
 
 ---
 
-## Scoped Implementation Guidance
+## Contextual instructions
 
-When a task involves implementing, debugging, or reviewing code, read [docs/engineering-guidelines.md](docs/engineering-guidelines.md) for the detailed workflow, coding conventions, testing, and dependency guidance.
+Before starting work, read every matching document relative to this AGENTS.md. Revisit the selection when the scope changes.
+
+| Task | Instructions |
+| --- | --- |
+| Any code implementation, debugging, refactoring or review, including dependencies | [ENGINEERING.md](Instructions/ENGINEERING.md) |
+| Writing, debugging or reviewing Swift, including tests | [SWIFT.md](Instructions/SWIFT.md) |
+| Planning, writing, debugging or reviewing tests, mocks or fixtures, including regression coverage | [TESTING.md](Instructions/TESTING.md) |
+| Apple platforms, frameworks, Xcode, build, test, simulator or device work | [APPLE.md](Instructions/APPLE.md) |
+| Git operations, branches, commits, GitHub issues, pull requests or releases | [GIT.md](Instructions/GIT.md) |
+
+Use the skill tables to select the most specific match for each operation. Read its SKILL.md before that operation. Combine skills only for distinct needs. Keep the document rules in force even when no skill matches. Report missing required skills and respect project-specific instructions and the user's scope.
 
 ## Engineering Standards
 
@@ -72,29 +82,6 @@ Repeated mistakes are not.
 
 ---
 
-## Scoped Code Guidance
-
-Detailed file organization, Swift style, error handling, tests, mocks, fixtures, refactoring, and dependency guidance is in [docs/engineering-guidelines.md](docs/engineering-guidelines.md). Load it when the task touches code.
-
-## Git Hygiene
-
-### Commits
-
-- One logical change per commit
-- Present tense, imperative: "Add caching" not "Added caching"
-- First line ≤50 chars, blank line, then details
-- Follow GIT templates if present in the repository
-
-### Branches
-
-- `main` is always deployable
-- Feature: `feature/{description}`
-- Fix: `fix/{description}`
-- Hotfix: `hotfix/{hotfix version}`
-- Delete after merge
-
----
-
 ## Token Efficiency
 
 - Search before reading; read only the relevant ranges. Reuse context already read. Re-read when a file has changed, earlier output was incomplete, or verification requires it.
@@ -106,6 +93,16 @@ Detailed file organization, Swift style, error handling, tests, mocks, fixtures,
 - Delegate bounded, independent searches when parallelism or context isolation is useful. Use a lightweight model for exploration when available.
 - Lead with the result and skip routine tool narration. The final report should still state changes and requested validation, including failures or unverified results.
 - After two failed attempts at the same fix, stop repeating it without new evidence. Summarize the findings, update the hypothesis, and choose the next diagnostic step.
+
+### Additional efficiency rules
+
+- Never re-read files you just wrote or edited. You know the contents.
+- Never re-run commands to "verify" unless the outcome was uncertain.
+- Don't echo back large blocks of code or file contents unless asked.
+- Batch related edits into single operations. Don't make 5 edits when 1 handles it.
+- Skip confirmations like "I'll continue..."  Just do it.
+- If a task needs 1 tool call, don't use 3. Plan before acting.
+- Do not summarize what you just did unless the result is ambiguous or you need additional input.
 
 ---
 
