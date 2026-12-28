@@ -2,7 +2,10 @@
 My personal collections of Skills
 
 ## AGENTS.md
-- Inspired by ([@afterxleep](https://github.com/afterxleep/agents))
+
+[AGENTS.md](AGENTS.md) defines the rules that apply to every task and points Codex to the relevant guides in [Instructions/](Instructions/). Each guide covers one area (engineering, Swift, testing, Apple development, or Git) and explains which skills to use and when.
+
+For global use, copy both `AGENTS.md` and `Instructions/` into `~/.codex/`. Install the referenced skills separately.
 
 ## Personal
 - ios-review-and-quality-improvements ([@twannl](https://x.com/twannl/status/2019016628676030935?s=20))
@@ -14,6 +17,10 @@ My personal collections of Skills
 - Local Codex plugin bundling the Apple development skills exported from Xcode.
 - Manifest: `Plugins/apple-xcode-skills/.codex-plugin/plugin.json`
 - Skills: `Plugins/apple-xcode-skills/skills/`
+
+### AvdLee
+- [SwiftUI Expert](https://github.com/AvdLee/SwiftUI-Agent-Skill) — `swiftui-expert@swiftui-expert-skill`
+- [Swift Concurrency](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) — `swift-concurrency@swift-concurrency-agent-skill`
 
 ## Third Party
 
@@ -36,12 +43,6 @@ pfw login
 ```
 ```bash
 pfw install --tool agents
-```
-
-### Egonex-AI
-- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything)
-```bash
-curl -fsSL https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/install.sh | bash -s codex
 ```
 
 ### Emil Kowalski
@@ -77,14 +78,6 @@ npx skills@latest add emilkowalski/skills
   ```
 
 ### AvdLee
-- [swiftui-expert-skill](https://github.com/AvdLee/SwiftUI-Agent-Skill)
-```bash
-npx skills add https://github.com/avdlee/swiftui-agent-skill --skill swiftui-expert-skill
-```
-- [swift-concurrency](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill)
-```bash
-npx skills add https://github.com/avdlee/swift-concurrency-agent-skill --skill swift-concurrency
-```
 - [core-data-expert](https://github.com/AvdLee/Core-Data-Agent-Skill)
 ```bash
 npx skills add https://github.com/avdlee/core-data-agent-skill --skill core-data-expert
